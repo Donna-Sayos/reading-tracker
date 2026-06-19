@@ -1,0 +1,9 @@
+# Dependencies
+node_modules
+
+# OS/System files
+.DS_Store
+
+# Build outputs (Vite's build folder)
+dist/
+dist-ssr/
