@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" class="h-full">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Reading Tracker</title>
+    <style>
+      @import "tailwindcss";
+      @theme {
+        --color-light-1: #e8dfe2;
+        --color-light-2: #c8bec8;
+        --color-light-3: #8e8493;
+        --color-light-4: #b89aaf;
+        --color-light-5: #a9bdd8;
+        
+        --color-dark-1: #2f2f48;
+        --color-dark-2: #314d67;
+        --color-dark-3: #334159;
+        --color-dark-4: #24547d;
+        --color-dark-5: #3c4b6c;
+      }
+
+     @variant dark (&:where(.dark, .dark *));
+    </style>
+  </head>
+  <body class="h-full">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
